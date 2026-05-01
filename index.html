@@ -208,6 +208,56 @@
       margin: 0;
     }
 
+    .contact-section {
+      margin-top: 4rem;
+      display: grid;
+      gap: 2rem;
+      padding: 3rem 2rem;
+      border-radius: 28px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .contact-grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .contact-copy h2 {
+      font-size: clamp(2rem, 3vw, 2.6rem);
+      margin-bottom: 1rem;
+    }
+
+    .contact-copy p {
+      max-width: 620px;
+      margin-bottom: 0;
+    }
+
+    .contact-card {
+      background: rgba(13,24,54,0.9);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 24px;
+      padding: 2rem;
+    }
+
+    .contact-card h3 {
+      margin-bottom: 1rem;
+      font-size: 1.15rem;
+    }
+
+    .contact-card p,
+    .contact-card a {
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    .contact-card a {
+      display: inline-block;
+      margin-top: 0.85rem;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
     footer {
       margin-top: 4rem;
       border-top: 1px solid rgba(255,255,255,0.08);
@@ -222,6 +272,10 @@
 
     @media (min-width: 840px) {
       .hero {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .contact-grid {
         grid-template-columns: 1fr 1fr;
       }
     }
@@ -280,8 +334,25 @@
       </div>
     </section>
 
-    <footer id="contact">
-      <span>Koenig Solutions � Delivering purposeful digital growth.</span>
+    <section id="contact" class="contact-section">
+      <div class="contact-grid">
+        <div class="contact-copy">
+          <div class="eyebrow">Contact</div>
+          <h2>Ready to connect with Koenig Solutions?</h2>
+          <p>Reach out for strategy consultations, solution planning, or support for existing technology initiatives. Our team is here to help your business drive growth with smarter digital operations.</p>
+        </div>
+        <div class="contact-card">
+          <h3>Get in touch</h3>
+          <p>Email: <a href="mailto:hello@koenigsolutions.com">hello@koenigsolutions.com</a></p>
+          <p>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+          <p>Location: 275 Innovation Drive, Suite 200</p>
+          <p>Office hours: Mon–Fri, 9:00 AM – 6:00 PM</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>Koenig Solutions • Delivering purposeful digital growth.</span>
       <span>Contact us: hello@koenigsolutions.com</span>
     </footer>
   </div>
